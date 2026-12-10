@@ -73,10 +73,6 @@ int main()
     Buffer c = std::move(a);   // ?
     b = c;                     // ?
     c = std::move(b);          // ?
-    a = a;
-    std::vector<Buffer> v;
-    v.push_back(Buffer(1));
-    v.push_back(Buffer(2));
-    v.push_back(Buffer(3));                     // ?
+    a = a;                 // ?
     return 0;
 }
