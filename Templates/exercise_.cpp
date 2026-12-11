@@ -25,7 +25,7 @@ int main()
     std::cout << item.first() << '\n';
     std::cout << item.second() << '\n';
     auto number = 1;
-    auto item2 = Pair<int, std::string>(number, std::string("hi"));
+    auto item2 = Pair<int, std::string>(number, "hi");
     std::cout << item2.first() << '\n';
     std::cout << item2.second() << '\n';
     return 0;
