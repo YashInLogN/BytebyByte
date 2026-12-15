@@ -1,0 +1,3 @@
+/Users/yashchaudhary/Documents/bytebybyte/Matrix/build/debug/CMakeFiles/matrix_demo.dir
+/Users/yashchaudhary/Documents/bytebybyte/Matrix/build/debug/CMakeFiles/edit_cache.dir
+/Users/yashchaudhary/Documents/bytebybyte/Matrix/build/debug/CMakeFiles/rebuild_cache.dir
