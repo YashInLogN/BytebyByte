@@ -51,6 +51,21 @@ class Matrix{
         }
         return mult;
     }
+    Matrix operator-(const Matrix& other) const{
+        if(rows_ != other.rows_ || cols_ != other.cols_){
+            throw std::invalid_argument("Matrices are not equal!!");
+        }
+
+        Matrix sub(rows_, cols_);
+
+        for(std::size_t row = 0; row < rows_; ++row){
+            for(std::size_t col = 0; col < cols_; ++col){
+                sub(row, col) = (*this)(row, col) - other(row, col);
+            }
+        }
+
+        return sub;
+    }
     std::size_t cols() const{
         return cols_;
     }
@@ -68,18 +83,3 @@ class Matrix{
         std::vector<T> data_;
 };
 
-int main()
-{
-    Matrix<int> a(2, 3);
-    Matrix<int> b(3, 2);
-    Matrix<int> c(3, 2);
-    a(0, 0) = 1;
-    a(0, 1) = 2;
-    b(0, 0) = 2;
-    b(0, 1) = 3;
-    //Matrix<int> sum = a + b;
-    Matrix<int> mult = a * b;
-    //std::cout << sum(0, 0) << ", " << sum(0, 1) << '\n';
-    std::cout << mult(0, 0) << ", " << mult(0, 1) << '\n';
-    return 0;
-}

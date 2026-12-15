@@ -1,0 +1,5 @@
+/Users/yashchaudhary/Documents/bytebybyte/MatrixPlayground/build/debug/CMakeFiles/matrix_demo.dir
+/Users/yashchaudhary/Documents/bytebybyte/MatrixPlayground/build/debug/CMakeFiles/matrix_copy_tests.dir
+/Users/yashchaudhary/Documents/bytebybyte/MatrixPlayground/build/debug/CMakeFiles/matrix_move_tests.dir
+/Users/yashchaudhary/Documents/bytebybyte/MatrixPlayground/build/debug/CMakeFiles/edit_cache.dir
+/Users/yashchaudhary/Documents/bytebybyte/MatrixPlayground/build/debug/CMakeFiles/rebuild_cache.dir
