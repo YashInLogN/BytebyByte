@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names -fsanitize=address,undefined CMakeFiles/pixel_simd.dir/src/main.cpp.o CMakeFiles/pixel_simd.dir/src/neon_pixel_invert.cpp.o -o pixel_simd
