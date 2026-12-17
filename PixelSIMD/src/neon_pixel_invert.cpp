@@ -1,5 +1,4 @@
 #include<arm_neon.h>
-#include<cstddef>
 #include<cstdint>
 #include "pixel_invert.hpp"
 
