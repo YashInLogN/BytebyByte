@@ -2,15 +2,23 @@ cmake_minimum_required(VERSION 3.20)
 
 project(PixelSIMD LANGUAGES CXX)
 
-# add_executable(pixel_simd
-#     src/main.cpp
+
+# add_executable(pixel_simd # pixel_inversion
+#     src/main.cpp 
 #     src/pixel_invert.cpp
-#     src/neon_pixel_invert.cpp
+#     src/neon_pixel_invert.cpp 
 # )
 
-add_executable(pixel_simd
-    src/main.cpp 
-    src/neon_pixel_invert.cpp 
+# add_executable(pixel_simd # flat_thresholding
+#     src/main_.cpp 
+#     src/pixel_threshold.cpp 
+#     src/neon_pixel_threshold.cpp
+# )
+
+add_executable(pixel_simd # padded GrayScale-Image
+    src/_main_.cpp 
+    src/threshold_image.cpp 
+    src/neon_threshold_image.cpp
 )
 
 target_compile_features(pixel_simd PRIVATE cxx_std_20)
