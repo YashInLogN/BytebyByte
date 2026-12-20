@@ -21,23 +21,23 @@ find_package(pybind11 CONFIG REQUIRED)
 # target_include_directories(pixel_bridge PRIVATE include)
 # target_compile_features(pixel_bridge PRIVATE cxx_std_20)
 
-# pybind11_add_module(flatten_threshold //flat_threshold
-#     src/flat_threshold.cpp 
-#     src/flat_binding.cpp
-# )
-
-# target_include_directories(flatten_threshold PRIVATE include)
-# target_compile_features(flatten_threshold PRIVATE cxx_std_20)
-
-pybind11_add_module(grayscale_image 
-    src/image_binding.cpp 
-    src/neon_image.cpp 
+pybind11_add_module(flatten_threshold 
+    src/flat_threshold.cpp 
+    src/flat_binding.cpp
 )
 
-target_include_directories(grayscale_image PRIVATE include)
-target_compile_features(grayscale_image PRIVATE cxx_std_20)
+target_include_directories(flatten_threshold PRIVATE include)
+target_compile_features(flatten_threshold PRIVATE cxx_std_20)
 
-target_compile_options(grayscale_image PRIVATE 
+# pybind11_add_module(grayscale_image 
+#     src/image_binding.cpp 
+#     src/neon_image.cpp 
+# )
+
+# target_include_directories(grayscale_image PRIVATE include)
+# target_compile_features(grayscale_image PRIVATE cxx_std_20)
+
+target_compile_options(flatten_threshold PRIVATE 
     -Wall 
     -Wextra 
     -Wpedantic 
@@ -51,11 +51,11 @@ if(ENABLE_SANITIZERS)
        OR CMAKE_CXX_COMPILER_ID STREQUAL "Clang"
        OR CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
         
-       target_compile_options(grayscale_image PRIVATE 
+       target_compile_options(flatten_threshold PRIVATE 
             -fsanitize=address,undefined
             -fno-omit-frame-pointer )
 
-        target_link_options(grayscale_image PRIVATE 
+        target_link_options(flatten_threshold PRIVATE 
             -fsanitize=address,undefined )
 
     else()
