@@ -26,19 +26,11 @@ def invert_fake(input, mode="auto"):
 
     return torch.empty_like(input)
 
-def preprocess(x):
-    inverted = torch.ops.pixel_ops.invert(x)
-    return inverted.float()/ 255.0
-
-
 x = torch.arange(35, dtype=torch.uint8)
 
-eager_result = preprocess(x)
+result = torch.ops.pixel_ops.invert(x)
 
-compiled = torch.compile(preprocess)
-compiled_result = compiled(x)
-
-torch.testing.assert_close(eager_result, compiled_result)
+torch.testing.assert_close(result, 255 - x)
 
 report = torch.library.opcheck(
     torch.ops.pixel_ops.invert.default,
